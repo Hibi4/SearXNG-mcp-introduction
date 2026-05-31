@@ -1,0 +1,5 @@
+.env
+
+# git reset HEAD~2 
+# .\venv312\Scripts\python.exe main.py 
+# error code 429: Too Many requests 
